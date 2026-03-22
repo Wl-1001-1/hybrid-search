@@ -1,0 +1,5 @@
+interface:
+  display_name: "Hybrid Search"
+  short_description: "Fast web search, fetch, and crawl with explicit tool choice."
+  default_prompt: "Use $hybrid-search and prefer explicit --engine or --tool selection between Exa, Grok, Tavily, and Firecrawl based on the request instead of relying on auto routing unless the task is ambiguous."
+

@@ -1,0 +1,41 @@
+{
+  "exa": {
+    "profiles": [
+      { "id": "main", "api_key": "YOUR_EXA_API_KEY" }
+    ],
+    "base_url": "https://api.exa.ai",
+    "timeout_seconds": 30
+  },
+  "grok": {
+    "profiles": [
+      { "id": "main", "api_key": "YOUR_GROK_API_KEY" }
+    ],
+    "base_url": "https://your-grok-endpoint.example",
+    "model": "grok-4.1-fast",
+    "timeout_seconds": 120,
+    "extra_body": {},
+    "extra_headers": {},
+    "cooldown": {
+      "enabled": true,
+      "state_file": "runtime/cooldowns.json",
+      "default_minutes": 15,
+      "rate_limit_minutes": 20,
+      "quota_minutes": 60,
+      "auth_minutes": 360
+    }
+  },
+  "tavily": {
+    "api_key": "YOUR_TAVILY_API_KEY",
+    "base_url": "https://api.tavily.com"
+  },
+  "firecrawl": {
+    "api_key": "YOUR_FIRECRAWL_API_KEY",
+    "base_url": "https://api.firecrawl.dev/v2"
+  },
+  "defaults": {
+    "num": 5,
+    "fetch_top": 3,
+    "fetch_concurrency": 3,
+    "fetch_max_chars": 4000
+  }
+}

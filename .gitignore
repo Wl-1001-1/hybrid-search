@@ -1,0 +1,17 @@
+﻿config.json
+runtime/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+.env
+.env.*
+.venv/
+venv/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+backup/
+.claude/
